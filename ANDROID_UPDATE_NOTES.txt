@@ -1,0 +1,5 @@
+ANDROID PROJECT NOTE
+
+This software archive contains two copies of the Android Gradle project: the root app/ project (used by BUILD_NICA_APK.bat) and NICA_Android_App/. Both source copies have been synchronized for the camera-free file-picker update, Gradle 8.9, and version 1.2 (versionCode 3).
+
+The existing NICA.apk files are old builds and do not include the updated source. Rebuild on the Windows PC with BUILD_NICA_APK.bat. The result will be copied to the root NICA.apk. The generated debug APK is for testing; a signed release build is required for Play Store distribution.

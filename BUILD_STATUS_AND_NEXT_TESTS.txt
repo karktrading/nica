@@ -1,0 +1,26 @@
+NICA RELEASE CANDIDATE WORKING PACKAGE
+Prepared from the supplied NICA project files, 15 December 2026.
+
+Included:
+- Flask website source, templates, and static assets.
+- Existing private student-to-staff chat patch.
+- Camera-enabled website upload helper and Android WebView file chooser source.
+- Android project source (Gradle wrapper corrected to 8.9 for Android Gradle Plugin 8.7.3).
+- Windows desktop wrapper source and the previously supplied NICA.exe.
+
+Important limitations:
+- This is NOT yet a verified production final release.
+- Messenger remains the existing private student-to-NICA staff text chat; student-to-student, group chat, attachment sharing, typing/online status, search, edit/delete/reply, and report/block functions are not implemented.
+- Flask runtime/browser tests could not be run in this build environment because Flask is not installed and package network access is unavailable.
+- Android source has not been rebuilt here; the Gradle wrapper requires a network download and an Android SDK. Physical-device camera and upload tests are still required.
+- The included Windows executable is the supplied existing executable; it has not been rebuilt from the updated source.
+- No live database, secret key, uploads, or backups are included. Preserve those on the NICA server and make a verified backup before any deployment.
+
+Static checks performed:
+- Python source parses successfully.
+- 73 Flask routes found, with no duplicate route paths or endpoint names.
+- All templates referenced by render_template exist.
+- SQLite integrity_check on the supplied database returned 'ok'; 32 tables found.
+- Static JavaScript syntax check passed where Node.js was available.
+
+Do not overwrite a live installation with this package until runtime, browser, Android, Windows, and backup/restore tests pass.

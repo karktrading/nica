@@ -1,0 +1,28 @@
+NICA ANDROID APK - SIMPLE BUILD
+
+This folder contains the NICA Android app project and a one-click Windows build script.
+
+BEFORE FIRST BUILD:
+1. Install Android Studio on your Windows laptop.
+2. Open Android Studio and finish the Setup Wizard.
+3. In Android Studio, open Tools > SDK Manager.
+4. Install Android SDK Platform 35 (Android 15 / API 35) and Android SDK Build-Tools.
+5. Close Android Studio.
+
+BUILD:
+1. Double-click BUILD_NICA_APK.bat.
+2. Keep the laptop connected to the internet for the first build (it downloads Gradle and Android dependencies).
+3. When it says BUILD SUCCESSFUL, NICA.apk will be in this folder.
+
+INSTALL:
+1. Transfer NICA.apk to the Android phone.
+2. Tap the file and approve Android's install prompt for this file source if requested.
+3. Open NICA.
+4. Enter the address of the existing NICA server when asked.
+
+IMPORTANT:
+- This creates a native Android APK shell that connects to the existing NICA Flask server.
+- It does not contain the Flask server or database.
+- The laptop/server must be running and reachable by the phone. For a local-only server, connect both devices to the same Wi-Fi.
+- This does not modify your existing NICA desktop app, nica.db, or records.
+- If the build fails, send a screenshot of the build window so the error can be fixed.
